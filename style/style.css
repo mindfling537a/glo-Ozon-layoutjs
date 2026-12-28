@@ -94,10 +94,11 @@ nav .logo {
   margin-right: 15px;
   background-repeat: no-repeat;
   background-size: contain;
-  background-size: 94%;
+  background-size: 110%;
   background-position: 0;
   /* todo svg o-zone logo text */
-  background-image: url("../img/logo.png");
+  /* background-image: url("../img/logo.png"); */
+  background-image: url("../img/logo_ozone.svg");
   border-radius: 1px;
   /* outline: 2px solid transparent; */
   outline-offset: 6px;
