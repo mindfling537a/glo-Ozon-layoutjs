@@ -575,7 +575,7 @@ nav .search-btn button::before {
   height: 230px;
   margin: auto;
   max-width: 200px;
-  max-height: 200px;
+  max-height: 170px;
   background-position: center;
   background-size: contain;
   background-repeat: no-repeat;
