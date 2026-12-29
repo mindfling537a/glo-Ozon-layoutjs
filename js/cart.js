@@ -1,30 +1,34 @@
 console.log("Hello footer index");
 
-// расбота с модальным окном корзины
-const cartBtn = document.getElementById("cart");
-const cartModal = document.querySelector(".cart");
-const cartClose = cartModal.querySelector(".cart-close");
+const cart = () => {
+  // расбота с модальным окном корзины
+  const cartBtn = document.getElementById("cart");   // .cart-btn
+  const cartModal = document.querySelector(".cart"); // .modal .cart-overlay``
+  const cartClose = cartModal.querySelector(".cart-close");
 
-const openCart = (e) => {
-  if (cartModal) {
-    // что такое всплытие событий
-    console.log(e?.target);
-    console.log(e?.target.closest("#cart"));
-    // todo переделать с помощью класса close open
-    cartModal.style.display = "flex";
+  const openCart = (e) => {
+    if (cartModal) {
+      // todo переделать с помощью класса close open
+      // cartModal.classList.add('flex');
+      cartModal.style.display = "flex";
+    }
+  };
+
+  const closeCart = (e) => {
+    if (cartModal) {
+      // todo modal close
+      // cartModal.classList.remove("flex");
+      cartModal.style.display = "";
+    }
+  };
+
+  if (cartBtn) {
+    cartBtn.addEventListener("click", openCart);
+  }
+
+  if (cartClose) {
+    cartClose.addEventListener("click", closeCart);
   }
 };
 
-const closeCart = () => {
-  if (cartModal) {
-    cartModal.style.display = "";
-  }
-};
-
-if (cartBtn) {
-  cartBtn.addEventListener("click", openCart);
-}
-
-if (cartClose) {
-  cartClose.addEventListener("click", closeCart);
-}
+export default cart;
