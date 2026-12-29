@@ -1,7 +1,7 @@
 'use strict';
 
 const app = (title) => {
-  console.log(`Hello ${title}`);
+  console.log(`Hello main defer ${title}`);
 
   const siteTitle = document.getElementById('title');
   siteTitle.textContent = 'O-Zone on JS';
@@ -14,4 +14,4 @@ const app = (title) => {
 }
 
 
-app('DImantion');
+app('Dream Dim');
