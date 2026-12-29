@@ -1,14 +1,27 @@
 @font-face {
+  font-family: "Arials";
+  src: url("../fonts/Arial-BoldMT.woff2") format("woff2");
+  font-weight: 900;
+}
+
+@font-face {
   font-family: "GTEestiProText";
-  src: url("../fonts/GT-Eesti-Pro-Text-Bold.OTF") format("opentype");
+  src: url("../fonts/GTEestiProDisplay-UltraBold.woff2") format("woff2");
+  font-weight: 900;
+}
+
+@font-face {
+  font-family: "GTEestiProText";
+  src: url("../fonts/GTEestiProText-Bold.woff2") format("woff2");
   font-weight: 700;
 }
 
 @font-face {
   font-family: "GTEestiProText";
-  src: url("../fonts/GT-Eesti-Pro-Text-Regular.OTF") format("opentype");
+  src: url("../fonts/GTEestiProText-Regular.woff2") format("woff2");
   font-weight: 500;
 }
+
 
 body {
   font-family: "GTEestiProText", Arial, sans-serif;
