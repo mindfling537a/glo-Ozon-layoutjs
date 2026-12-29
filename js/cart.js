@@ -5,9 +5,12 @@ const cartBtn = document.getElementById("cart");
 const cartModal = document.querySelector(".cart");
 const cartClose = cartModal.querySelector(".cart-close");
 
-// todo переделать с помощью класса close open
-const openCart = () => {
+const openCart = (e) => {
   if (cartModal) {
+    // что такое всплытие событий
+    console.log(e?.target);
+    console.log(e?.target.closest("#cart"));
+    // todo переделать с помощью класса close open
     cartModal.style.display = "flex";
   }
 };
@@ -19,14 +22,9 @@ const closeCart = () => {
 };
 
 if (cartBtn) {
-  cartBtn.addEventListener("click", (e) => {
-    console.log(e.target.closest("#cart"));
-    openCart();
-  });
+  cartBtn.addEventListener("click", openCart);
 }
 
 if (cartClose) {
-  cartClose.addEventListener("click", (e) => {
-    closeCart();
-  });
+  cartClose.addEventListener("click", closeCart);
 }
